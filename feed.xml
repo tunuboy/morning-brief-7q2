@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 28 Nov 2026 23:12:50 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:52:48 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Sunday, November 29, 2026</title>
+      <description>Today's three: One. The AI edge is context, not the model. Put your docs in one place. Pipe them in over MCP. Every assistant knows your work. Two. Bending Spoons keeps proving operating beats inventing. Buy tired software. Run it lean. Raise the price.</description>
+      <itunes:summary>Today's three: One. The AI edge is context, not the model. Put your docs in one place. Pipe them in over MCP. Every assistant knows your work. Two. Bending Spoons keeps proving operating beats inventing. Buy tired software. Run it lean. Raise the price.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-11-29.mp3" length="1815525" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:03:03</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Saturday, November 28, 2026</title>
       <description>Today's three: One. Bending Spoons proves operating beats inventing. Buy tired software. Run it lean. Raise the price. Two. The real AI bottleneck is power. Arbor is building clean turbines fast enough to matter. Three. If you're raising, go after founders turned investors. Match your story to the company they built.</description>
