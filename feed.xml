@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 29 Nov 2026 12:52:48 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:39:33 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Monday, November 30, 2026</title>
+      <description>Today's three: One. Coding is solved. The edge moved to taste and distribution. Every builder needs a marketing half now. Two. Own the system around the model. Routing, memory and logs are yours. The model you can swap. Three. Build things that compound. If it doesn't get better with every customer, it's a weekend project, not a moat.</description>
+      <itunes:summary>Today's three: One. Coding is solved. The edge moved to taste and distribution. Every builder needs a marketing half now. Two. Own the system around the model. Routing, memory and logs are yours. The model you can swap. Three. Build things that compound. If it doesn't get better with every customer, it's a weekend project, not a moat.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-11-30.mp3" length="2404605" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:02</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Sunday, November 29, 2026</title>
       <description>Today's three: One. The AI edge is context, not the model. Put your docs in one place. Pipe them in over MCP. Every assistant knows your work. Two. Bending Spoons keeps proving operating beats inventing. Buy tired software. Run it lean. Raise the price.</description>
