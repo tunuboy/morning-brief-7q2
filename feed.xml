@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 30 Nov 2026 09:39:33 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:50:50 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Tuesday, December 01, 2026</title>
+      <description>Today's three: One. Leopold's betting twenty twenty-seven brings three years of progress at once. Position before the consensus moves. Two. Build for your former self. Teach your buyers, sell the outcome, ship every single week. Three. AI can run cryptanalysis now. Don't lean on a single assumption. Build the backup in.</description>
+      <itunes:summary>Today's three: One. Leopold's betting twenty twenty-seven brings three years of progress at once. Position before the consensus moves. Two. Build for your former self. Teach your buyers, sell the outcome, ship every single week. Three. AI can run cryptanalysis now. Don't lean on a single assumption. Build the backup in.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-01.mp3" length="2304141" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:03:58</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Monday, November 30, 2026</title>
       <description>Today's three: One. Coding is solved. The edge moved to taste and distribution. Every builder needs a marketing half now. Two. Own the system around the model. Routing, memory and logs are yours. The model you can swap. Three. Build things that compound. If it doesn't get better with every customer, it's a weekend project, not a moat.</description>
