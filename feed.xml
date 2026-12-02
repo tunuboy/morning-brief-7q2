@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 01 Dec 2026 10:50:50 +0700</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:19:15 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Wednesday, December 02, 2026</title>
+      <description>Your daily two-host newsletter brief.</description>
+      <itunes:summary>Your daily two-host newsletter brief.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-02.mp3" length="2682477" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:31</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Tuesday, December 01, 2026</title>
       <description>Today's three: One. Leopold's betting twenty twenty-seven brings three years of progress at once. Position before the consensus moves. Two. Build for your former self. Teach your buyers, sell the outcome, ship every single week. Three. AI can run cryptanalysis now. Don't lean on a single assumption. Build the backup in.</description>
