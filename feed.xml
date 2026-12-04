@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 03 Dec 2026 10:57:33 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:33:03 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Friday, December 04, 2026</title>
+      <description>Today's three: One. AI cracked the encryption meant to replace today's. Eight giants want it swapped out now. Two. The next big robotics businesses may be in healthcare. The moats are data and the FDA. Three. If you're modeling scarce data, skip the giant model. Fix the data and demand uncertainty instead. That's your Friday, Boyd, go build something and we'll talk tomorrow.</description>
+      <itunes:summary>Today's three: One. AI cracked the encryption meant to replace today's. Eight giants want it swapped out now. Two. The next big robotics businesses may be in healthcare. The moats are data and the FDA. Three. If you're modeling scarce data, skip the giant model. Fix the data and demand uncertainty instead. That's your Friday, Boyd, go build something and we'll talk tomorrow.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-04.mp3" length="2423565" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:06</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Thursday, December 03, 2026</title>
       <description>Today's three: One. Hire the person, not the job spec, and move fast on them. Two. Before an agent runs alone, ask what a wrong answer would cost. Three. Big AI numbers are worth tracing. Real money in, thin receipts out. That's your Thursday, Boyd, go build something and we'll talk tomorrow.</description>
