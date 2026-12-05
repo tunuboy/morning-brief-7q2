@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 04 Dec 2026 10:33:03 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:50:17 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Saturday, December 05, 2026</title>
+      <description>Today's three: One. Amazon came to re:Invent swinging at every layer. A free trillion-parameter model, its own chips, and a bet that agents run the cloud now. Two. The 2027 AI playbook is about value, not usage. Let the experts redesign the work, and set a real goal with a number on it. Three. And steal Buffett's test. Build the thing that needs less capital every year, not more.</description>
+      <itunes:summary>Today's three: One. Amazon came to re:Invent swinging at every layer. A free trillion-parameter model, its own chips, and a bet that agents run the cloud now. Two. The 2027 AI playbook is about value, not usage. Let the experts redesign the work, and set a real goal with a number on it. Three. And steal Buffett's test. Build the thing that needs less capital every year, not more.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-05.mp3" length="2833629" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:41</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Friday, December 04, 2026</title>
       <description>Today's three: One. AI cracked the encryption meant to replace today's. Eight giants want it swapped out now. Two. The next big robotics businesses may be in healthcare. The moats are data and the FDA. Three. If you're modeling scarce data, skip the giant model. Fix the data and demand uncertainty instead. That's your Friday, Boyd, go build something and we'll talk tomorrow.</description>
