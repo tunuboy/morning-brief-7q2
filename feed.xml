@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 07 Dec 2026 11:17:53 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:29:32 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Tuesday, December 08, 2026</title>
+      <description>Today's three: One. Cheap, good-enough software is the disruptor now. And a forty-six-dollar model just beat a frontier one on its own task. Two. Anthropic's always-on agent pattern has five parts. The hard one is not spamming the person. Three. Tokens are in a glut, while the labs need two hundred seventy-seven billion in run rate just to keep pace.</description>
+      <itunes:summary>Today's three: One. Cheap, good-enough software is the disruptor now. And a forty-six-dollar model just beat a frontier one on its own task. Two. Anthropic's always-on agent pattern has five parts. The hard one is not spamming the person. Three. Tokens are in a glut, while the labs need two hundred seventy-seven billion in run rate just to keep pace.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-08.mp3" length="2433453" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:02</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Monday, December 07, 2026</title>
       <description>Today's three: Two. Forward deployed engineer is the fastest-growing role in tech, and Serval runs with no product managers. Three. Kupor's rule for Andreessen Horowitz and the government is the same. Check the incentives first.</description>
