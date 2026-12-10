@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 08 Dec 2026 14:29:32 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:26:23 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Thursday, December 10, 2026</title>
+      <description>Today's three: One. A.I. is poking holes in cryptography, so the new rule is agility. Update your encryption like software. Two. In vertical A.I., let your domain experts own the evals. Whoever writes them decides what the product becomes. Three. MCP is for tools, A2A is for other agents. Start with one small agent and add a protocol only when you need it.</description>
+      <itunes:summary>Today's three: One. A.I. is poking holes in cryptography, so the new rule is agility. Update your encryption like software. Two. In vertical A.I., let your domain experts own the evals. Whoever writes them decides what the product becomes. Three. MCP is for tools, A2A is for other agents. Start with one small agent and add a protocol only when you need it.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-10.mp3" length="2802405" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:40</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Tuesday, December 08, 2026</title>
       <description>Today's three: One. Cheap, good-enough software is the disruptor now. And a forty-six-dollar model just beat a frontier one on its own task. Two. Anthropic's always-on agent pattern has five parts. The hard one is not spamming the person. Three. Tokens are in a glut, while the labs need two hundred seventy-seven billion in run rate just to keep pace.</description>
