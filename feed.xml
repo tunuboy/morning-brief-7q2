@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 10 Dec 2026 14:26:23 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:32:29 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Friday, December 11, 2026</title>
+      <description>Today's three: Two. The next big A.I. bet might be the factory floor. And a reminder that A.I. stocks can fall hard even when the business is booming. Three. Real transformation feels risky, and Hassabis thinks the whole thing arrives faster than we expect.</description>
+      <itunes:summary>Today's three: Two. The next big A.I. bet might be the factory floor. And a reminder that A.I. stocks can fall hard even when the business is booming. Three. Real transformation feels risky, and Hassabis thinks the whole thing arrives faster than we expect.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-11.mp3" length="2559237" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:15</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Thursday, December 10, 2026</title>
       <description>Today's three: One. A.I. is poking holes in cryptography, so the new rule is agility. Update your encryption like software. Two. In vertical A.I., let your domain experts own the evals. Whoever writes them decides what the product becomes. Three. MCP is for tools, A2A is for other agents. Start with one small agent and add a protocol only when you need it.</description>
