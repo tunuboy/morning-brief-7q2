@@ -1,0 +1,1 @@
+Today's three: One. Open models run most of the tokens now, but the frontier still earns most of the money. Two. Glean's Arvind Jain says route each task to the cheapest model that works and cut your AI bill by three times. Three. Jeff Patton's reminder. AI speeds you up, but outcomes still beat output.

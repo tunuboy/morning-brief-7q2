@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 13 Dec 2026 14:58:26 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:02:44 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Monday, December 14, 2026</title>
+      <description>Today's three: One. Open models run most of the tokens now, but the frontier still earns most of the money. Two. Glean's Arvind Jain says route each task to the cheapest model that works and cut your AI bill by three times. Three. Jeff Patton's reminder. AI speeds you up, but outcomes still beat output.</description>
+      <itunes:summary>Today's three: One. Open models run most of the tokens now, but the frontier still earns most of the money. Two. Glean's Arvind Jain says route each task to the cheapest model that works and cut your AI bill by three times. Three. Jeff Patton's reminder. AI speeds you up, but outcomes still beat output.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-14.mp3" length="2581101" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:19</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Sunday, December 13, 2026</title>
       <description>Today's three: One. GPT-6.3 Astra is cheap and strong on verifiable work. Weaker as a personal agent. Two. Gamma hit 100 million ARR with 50 people by charging the month users asked. Three. Wall Street sees the S&amp;P at 8,600 next year, even as the Fed keeps hiking.</description>
