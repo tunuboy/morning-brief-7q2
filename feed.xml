@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 14 Dec 2026 11:02:44 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:36:47 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Tuesday, December 15, 2026</title>
+      <description>Today's three: One. Hand a whole task, or a whole area, to an agent. Then measure what it replaced. Two. Boring software plus AI is a real wedge. Beacon proved it at 1.75 billion. Three. In the market, the expectation moves the price. Not the headline.</description>
+      <itunes:summary>Today's three: One. Hand a whole task, or a whole area, to an agent. Then measure what it replaced. Two. Boring software plus AI is a real wedge. Beacon proved it at 1.75 billion. Three. In the market, the expectation moves the price. Not the headline.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-15.mp3" length="2657973" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:30</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Monday, December 14, 2026</title>
       <description>Today's three: One. Open models run most of the tokens now, but the frontier still earns most of the money. Two. Glean's Arvind Jain says route each task to the cheapest model that works and cut your AI bill by three times. Three. Jeff Patton's reminder. AI speeds you up, but outcomes still beat output.</description>
