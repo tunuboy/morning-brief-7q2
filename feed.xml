@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 16 Dec 2026 11:37:30 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:39:20 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Thursday, December 17, 2026</title>
+      <description>Today's three: One. Build your app so Claude can test it. Fewer interruptions means more agents running at once. Two. The PM, the designer, and the engineer are merging into the product builder. Judgment becomes the job. Three. Robots still need humans. And those humans are becoming the most valuable training data in AI.</description>
+      <itunes:summary>Today's three: One. Build your app so Claude can test it. Fewer interruptions means more agents running at once. Two. The PM, the designer, and the engineer are merging into the product builder. Judgment becomes the job. Three. Robots still need humans. And those humans are becoming the most valuable training data in AI.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-17.mp3" length="2407413" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:05</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Wednesday, December 16, 2026</title>
       <description>Today's three: One. Boring enterprise plus agents is a real wedge. Factory got to a hundred million by owning the approval step, not the whole engineer. Two. The comeback habit. Watch your harshest critics all the way through. Three. Check your results less often. Most of the day-to-day is noise.</description>
