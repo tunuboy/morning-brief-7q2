@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 17 Dec 2026 10:39:20 +0700</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:58:28 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Friday, December 18, 2026</title>
+      <description>Today's three: One. OpenAI's Skydive runs your apps by voice, while you keep talking. The software stops being the thing you learn. Two. Stripe is betting the whole economy will run through APIs for agents. And it's buying the tools to meter intelligence. Three. In AI services, the model is one of six costs. Measure the human review, or your margin is a mirage.</description>
+      <itunes:summary>Today's three: One. OpenAI's Skydive runs your apps by voice, while you keep talking. The software stops being the thing you learn. Two. Stripe is betting the whole economy will run through APIs for agents. And it's buying the tools to meter intelligence. Three. In AI services, the model is one of six costs. Measure the human review, or your margin is a mirage.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-18.mp3" length="2297181" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:03:50</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Thursday, December 17, 2026</title>
       <description>Today's three: One. Build your app so Claude can test it. Fewer interruptions means more agents running at once. Two. The PM, the designer, and the engineer are merging into the product builder. Judgment becomes the job. Three. Robots still need humans. And those humans are becoming the most valuable training data in AI.</description>
