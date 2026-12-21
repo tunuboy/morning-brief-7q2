@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 12:58:28 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:32:39 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Monday, December 21, 2026</title>
+      <description>Today's three: One. The software factory is a loop a PM runs. Aim the agent at the right problem, and it finds and fixes bugs you never saw. Two. Micron printed forty-seven billion and fell. Anthropic hit two trillion. The market is pricing the shovel-sellers cheap and the model layer rich. Three. Karp's whole pitch is love over lock-in. Say something true that's true only for you. That's the last real moat.</description>
+      <itunes:summary>Today's three: One. The software factory is a loop a PM runs. Aim the agent at the right problem, and it finds and fixes bugs you never saw. Two. Micron printed forty-seven billion and fell. Anthropic hit two trillion. The market is pricing the shovel-sellers cheap and the model layer rich. Three. Karp's whole pitch is love over lock-in. Say something true that's true only for you. That's the last real moat.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-21.mp3" length="2422965" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:04</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Friday, December 18, 2026</title>
       <description>Today's three: One. OpenAI's Skydive runs your apps by voice, while you keep talking. The software stops being the thing you learn. Two. Stripe is betting the whole economy will run through APIs for agents. And it's buying the tools to meter intelligence. Three. In AI services, the model is one of six costs. Measure the human review, or your margin is a mirage.</description>
