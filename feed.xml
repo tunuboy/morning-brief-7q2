@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 21 Dec 2026 13:32:39 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:43:09 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Tuesday, December 22, 2026</title>
+      <description>Today's three: One. The new Claude models can run for hours alone. Give them a deadline and a reference. Ask for bigger things. And let Sonnet handle the daily work. Two. The real skill now is managing the work, not doing it. Build agents for your inbox and your reports. Then run a whole team of them. Three. Casado backs the founder who fits the market. And on Wall Street, the names every bank agreed on lost money. The lonely picks won.</description>
+      <itunes:summary>Today's three: One. The new Claude models can run for hours alone. Give them a deadline and a reference. Ask for bigger things. And let Sonnet handle the daily work. Two. The real skill now is managing the work, not doing it. Build agents for your inbox and your reports. Then run a whole team of them. Three. Casado backs the founder who fits the market. And on Wall Street, the names every bank agreed on lost money. The lonely picks won.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-22.mp3" length="2282997" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:03:51</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Monday, December 21, 2026</title>
       <description>Today's three: One. The software factory is a loop a PM runs. Aim the agent at the right problem, and it finds and fixes bugs you never saw. Two. Micron printed forty-seven billion and fell. Anthropic hit two trillion. The market is pricing the shovel-sellers cheap and the model layer rich. Three. Karp's whole pitch is love over lock-in. Say something true that's true only for you. That's the last real moat.</description>
