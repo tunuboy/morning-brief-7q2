@@ -14,7 +14,16 @@
       <itunes:name>Boyd</itunes:name>
       <itunes:email>tunuboy@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 23 Dec 2026 10:52:45 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:16:05 +0700</lastBuildDate>
+    <item>
+      <title>Morning Brief — Thursday, December 24, 2026</title>
+      <description>Today's three: One. Agents scale, but a stronger model and real review beat a crowd of weak ones. Two. The win is in the critical three percent. Not in tuning everything, and not in tuning nothing. Three. Price software on the mistakes it prevents, not on the salary it replaces.</description>
+      <itunes:summary>Today's three: One. Agents scale, but a stronger model and real review beat a crowd of weak ones. Two. The win is in the critical three percent. Not in tuning everything, and not in tuning nothing. Three. Price software on the mistakes it prevents, not on the salary it replaces.</itunes:summary>
+      <enclosure url="https://tunuboy.github.io/morning-brief-7q2/episodes/morning-podcast-2026-12-24.mp3" length="2569701" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-podcast-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 10:30:00 +0700</pubDate>
+      <itunes:duration>00:04:18</itunes:duration>
+    </item>
     <item>
       <title>Morning Brief — Wednesday, December 23, 2026</title>
       <description>Today's three: One. Bots are writing the code now. Ramp's at seventy-four percent, Stripe over a thousand a week. Put humans on the risky calls, and start with one small loop. Two. Rauch says own your intelligence before the labs learn your business. And Anthropic will pay a hundred million to test the discoveries Claude is pulling out of DNA. Three. Suno says the AI era needs more product managers, not fewer. And Nvidia's record business is trading at half its old price. Bargain or trap, nobody agrees.</description>
